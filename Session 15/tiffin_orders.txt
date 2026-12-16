@@ -1,0 +1,9 @@
+Asha Patel,Veg Thali,26,3640
+Rohan Mehta,Jain Thali,20,3200
+Priya Shah,Gujarati Thali,30,4500
+Kiran Desai,Light Meal,15,1500
+Neha Joshi,Deluxe Thali,28,4900
+Vikram Rao,Dal Rice Combo,10,1200
+Divya Kapoor,Deluxe Thali,25,4250
+Divya Kapoor,Deluxe Thali,23,4050
+Divya Kapoor,Deluxe Thali,15,3550
